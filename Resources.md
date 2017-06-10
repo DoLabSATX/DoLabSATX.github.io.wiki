@@ -1,2 +1,2 @@
 # Resource Management
-[Lending Management](http://lend-items.appspot.com/)
+[Tool Library Management](http://lend-items.appspot.com/)
